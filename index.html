@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sarvam Clean - Tech-Driven Short-Term Rental & Real Estate Cleaning Services">
+  <title>Sarvam Clean | Premium Cleaning Services</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Images/Sarvam Clean Favicon.png">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Parallax Background -->
+  <div class="parallax-bg"></div>
+  
+  <!-- Global Floating Stars -->
+  <div class="global-stars">
+    <!-- 4-pointed sparkle stars -->
+    <div class="hero__star"></div>
+    <div class="hero__star"></div>
+    <div class="hero__star"></div>
+    <div class="hero__star"></div>
+    <div class="hero__star"></div>
+    <div class="hero__star"></div>
+    <div class="hero__star"></div>
+    <div class="hero__star"></div>
+    <!-- Glowing dots -->
+    <div class="hero__sparkle"></div>
+    <div class="hero__sparkle"></div>
+    <div class="hero__sparkle"></div>
+    <div class="hero__sparkle"></div>
+    <div class="hero__sparkle"></div>
+    <div class="hero__sparkle"></div>
+    <div class="hero__sparkle"></div>
+    <div class="hero__sparkle"></div>
+  </div>
+
+  <!-- ============================================
+       HEADER & NAVIGATION
+       ============================================ -->
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo">
+          <img src="Images/Sarvam Clean Logo 2 .png" alt="Sarvam Clean Logo" class="header__logo-img--large">
+          <div class="header__logo-text-stack">
+            <span class="brand-name">SARVAM</span>
+            <span class="brand-tagline">Clean</span>
+          </div>
+        </a>
+        
+        <nav class="nav">
+          <ul class="nav__list">
+            <button class="nav__close" aria-label="Close navigation">
+              <i data-lucide="x"></i>
+            </button>
+            <li><a href="index.html" class="nav__link active">Home</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="hospitality.html" class="nav__link">Hospitality</a></li>
+            <li><a href="real-estate.html" class="nav__link">Real Estate</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+            <li><button class="btn btn--primary btn--nav-pill" onclick="openModal()">Get a Quote</button></li>
+            <li class="nav__logo-mobile">
+              <img src="Images/Sarvam Clean Logo 2 .png" alt="Sarvam Clean">
+              <div class="nav__logo-text">
+                <span class="brand-name">SARVAM</span>
+                <span class="brand-tagline">Clean</span>
+              </div>
+            </li>
+          </ul>
+          <button class="nav__toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero">
+    
+    <div class="hero__content fade-in">
+      <span class="hero__badge"><i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Tech-Driven Cleaning Solutions</span>
+      <h1 class="hero__title">
+        Premium Cleaning for <br>
+        <span class="gradient-text">Short-Term Rentals & Real Estate</span>
+      </h1>
+      <p class="hero__subtitle">
+        Experience spotless spaces with our professional cleaning services. 
+        We specialize in Airbnb turnovers, vacation rentals, and real estate staging 
+        with guaranteed 5-star results.
+      </p>
+      <div class="hero__buttons btn-group">
+        <button class="btn btn--primary btn--large" onclick="openModal()">Book Now</button>
+        <a href="#services" class="btn btn--outline btn--large">Our Services</a>
+      </div>
+      <div class="hero__locations">
+        <span class="hero__locations-icon"><i data-lucide="map-pin" style="width: 18px; height: 18px;"></i></span>
+        <span>Proudly serving Greater Phoenix</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       VALUES / FEATURES SECTION
+       ============================================ -->
+  <section class="section values" id="services">
+    <div class="container">
+      <div class="values__header fade-in">
+        <h2>Why Choose <span class="gradient-text">Sarvam Clean</span></h2>
+        <p>We combine cutting-edge technology with meticulous attention to detail to deliver cleaning services that exceed expectations.</p>
+      </div>
+      
+      <div class="values__grid">
+        <div class="value-card fade-in stagger-1">
+          <div class="value-card__icon">
+            <i data-lucide="zap"></i>
+          </div>
+          <h4 class="value-card__title">Fast Turnovers</h4>
+          <p class="value-card__text">Quick and efficient cleaning between guests, ensuring your property is always guest-ready.</p>
+        </div>
+        
+        <div class="value-card fade-in stagger-2">
+          <div class="value-card__icon">
+            <i data-lucide="star"></i>
+          </div>
+          <h4 class="value-card__title">5-Star Quality</h4>
+          <p class="value-card__text">Our detailed cleaning checklist ensures every corner is spotless for those perfect reviews.</p>
+        </div>
+        
+        <div class="value-card fade-in stagger-3">
+          <div class="value-card__icon">
+            <i data-lucide="leaf"></i>
+          </div>
+          <h4 class="value-card__title">Eco-Friendly</h4>
+          <p class="value-card__text">We use environmentally safe products that are tough on dirt but gentle on the planet.</p>
+        </div>
+        
+        <div class="value-card fade-in stagger-4">
+          <div class="value-card__icon">
+            <i data-lucide="clock"></i>
+          </div>
+          <h4 class="value-card__title">Flexible Scheduling</h4>
+          <p class="value-card__text">Book same-day or schedule in advance. We work around your calendar.</p>
+        </div>
+        
+        <div class="value-card fade-in stagger-5">
+          <div class="value-card__icon">
+            <i data-lucide="shield-check"></i>
+          </div>
+          <h4 class="value-card__title">Insured & Bonded</h4>
+          <p class="value-card__text">Full peace of mind with our comprehensive insurance coverage for every job.</p>
+        </div>
+        
+        <div class="value-card fade-in stagger-6">
+          <div class="value-card__icon">
+            <i data-lucide="smartphone"></i>
+          </div>
+          <h4 class="value-card__title">Smart Booking</h4>
+          <p class="value-card__text">Easy online booking with real-time updates and photo documentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       VIDEO SECTION
+       ============================================ -->
+  <section class="section video-section" id="about">
+    <div class="container">
+      <div class="video__wrapper">
+        <div class="video__content fade-in">
+          <h2>Experience the <span class="gradient-text">Sarvam Difference</span></h2>
+          <p>We understand that your property is more than just a space—it's your investment and your guests' home away from home. That's why we go above and beyond standard cleaning.</p>
+          
+          <div class="video__features">
+            <div class="video__feature">
+              <span class="video__feature-icon"><i data-lucide="check" style="width: 14px; height: 14px;"></i></span>
+              <span>Detailed 50+ point cleaning checklist</span>
+            </div>
+            <div class="video__feature">
+              <span class="video__feature-icon"><i data-lucide="check" style="width: 14px; height: 14px;"></i></span>
+              <span>Before & after photo documentation</span>
+            </div>
+            <div class="video__feature">
+              <span class="video__feature-icon"><i data-lucide="check" style="width: 14px; height: 14px;"></i></span>
+              <span>Linen service & restocking available</span>
+            </div>
+            <div class="video__feature">
+              <span class="video__feature-icon"><i data-lucide="check" style="width: 14px; height: 14px;"></i></span>
+              <span>Direct integration with Airbnb calendars</span>
+            </div>
+          </div>
+          
+          <button class="btn btn--primary mt-4" onclick="openModal()">Schedule a Consultation</button>
+        </div>
+        
+        <div class="video__player fade-in">
+          <div class="video__placeholder">
+            <div class="video__placeholder-text">
+              <div class="video__play-btn">
+                <i data-lucide="play" style="width: 28px; height: 28px; margin-left: 4px;"></i>
+              </div>
+              <p>Watch Our Process</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIALS
+       ============================================ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials__header fade-in">
+        <h2>What Our <span class="gradient-text">Clients Say</span></h2>
+        <p>Don't just take our word for it—here's what property owners are saying about Sarvam Clean.</p>
+      </div>
+      
+      <div class="testimonials__grid">
+        <div class="testimonial-card fade-in stagger-1">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Sarvam Clean has been a game-changer for my Airbnb business. My reviews have gone from 4.5 to consistent 5-stars since I started using them!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">JM</div>
+            <div>
+              <div class="testimonial-card__name">Jessica M.</div>
+              <div class="testimonial-card__source">Airbnb Superhost</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card fade-in stagger-2">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"The attention to detail is incredible. They even arrange the towels beautifully and leave everything smelling fresh. Highly recommend!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">RK</div>
+            <div>
+              <div class="testimonial-card__name">Robert K.</div>
+              <div class="testimonial-card__source">Property Manager</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card fade-in stagger-3">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Professional, reliable, and always on time. The photo updates give me peace of mind even when I'm traveling. Worth every penny!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">SP</div>
+            <div>
+              <div class="testimonial-card__name">Sarah P.</div>
+              <div class="testimonial-card__source">VRBO Host</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CTA BANNER
+       ============================================ -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner__content fade-in">
+        <h2>Ready for Spotless Spaces?</h2>
+        <p>Join hundreds of satisfied property owners who trust Sarvam Clean for their cleaning needs.</p>
+        <button class="btn btn--outline btn--large" onclick="openModal()">Get Your Free Quote</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact__wrapper">
+        <div class="contact-info fade-in">
+          <h3>Get In Touch</h3>
+          <p class="mb-4">Ready to experience premium cleaning? Reach out today for a free quote.</p>
+          
+          <div class="contact-info__item">
+            <div class="contact-info__icon">
+              <i data-lucide="phone"></i>
+            </div>
+            <div>
+              <div class="contact-info__label">Phone</div>
+              <div class="contact-info__value">
+                <a href="tel:+16025765560">602-576-5560</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="contact-info__item">
+            <div class="contact-info__icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <div>
+              <div class="contact-info__label">Email</div>
+              <div class="contact-info__value">
+                <a href="mailto:info@sarvamclean.com">info@sarvamclean.com</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="contact-info__item">
+            <div class="contact-info__icon">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <div>
+              <div class="contact-info__label">Service Area</div>
+              <div class="contact-info__value">Greater Phoenix, AZ</div>
+            </div>
+          </div>
+          
+          <div class="social-links">
+            <a href="https://www.facebook.com/p/Sarvam-Cleaning-100065245341114/" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><i data-lucide="facebook"></i></a>
+            <a href="https://www.instagram.com/sarvamclean/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><i data-lucide="instagram"></i></a>
+            <a href="https://www.linkedin.com/company/sarvamclean/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+        
+        <div class="contact-form fade-in">
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="name">Full Name *</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address *</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="(469) 555-1234" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="property-type">Property Type *</label>
+                <select id="property-type" name="property-type" class="form-select" required>
+                  <option value="">Select type...</option>
+                  <option value="airbnb">Airbnb / VRBO</option>
+                  <option value="vacation-rental">Vacation Rental</option>
+                  <option value="real-estate">Real Estate</option>
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-group form-group--full">
+              <label class="form-label" for="clean-type">Service Needed *</label>
+              <select id="clean-type" name="clean-type" class="form-select" required>
+                <option value="">Select service...</option>
+                <option value="turnover">Turnover Cleaning</option>
+                <option value="deep-clean">Deep Cleaning</option>
+                <option value="move-out">Move-Out Cleaning</option>
+                <option value="staging">Staging Preparation</option>
+                <option value="regular">Regular Maintenance</option>
+              </select>
+            </div>
+            
+            <div class="form-group form-group--full">
+              <label class="form-label" for="message">Additional Details</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Tell us about your property and cleaning needs..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn--primary btn--large" style="width: 100%;">Send Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <img src="Images/Sarvam Clean Logo 2 .png" alt="Sarvam Clean" style="height: 50px;">
+            <div class="header__logo-text-stack">
+              <span class="brand-name">SARVAM</span>
+              <span class="brand-tagline">Clean</span>
+            </div>
+          </div>
+          <p class="footer__desc">Tech-driven cleaning solutions for short-term rentals and real estate properties. Delivering 5-star results, every time.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/p/Sarvam-Cleaning-100065245341114/" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><i data-lucide="facebook"></i></a>
+            <a href="https://www.instagram.com/sarvamclean/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><i data-lucide="instagram"></i></a>
+            <a href="https://www.linkedin.com/company/sarvamclean/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer__column">
+          <h4 class="footer__title">Services</h4>
+          <ul class="footer__links">
+            <li><a href="hospitality.html?service=airbnb">Airbnb Cleaning</a></li>
+            <li><a href="hospitality.html?service=vacation-rental">Vacation Rental Cleaning</a></li>
+            <li><a href="real-estate.html?service=move-in">Move-In Cleaning</a></li>
+            <li><a href="real-estate.html?service=move-out">Move-Out Cleaning</a></li>
+            <li><a href="real-estate.html?service=post-renovation">Post-Renovation Cleaning</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4 class="footer__title">Company</h4>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="hospitality.html">Hospitality</a></li>
+            <li><a href="real-estate.html">Real Estate</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__column">
+          <h4 class="footer__title">Service Areas</h4>
+          <ul class="footer__links">
+            <li><a href="contact.html">Phoenix</a></li>
+            <li><a href="contact.html">Scottsdale</a></li>
+            <li><a href="contact.html">Tempe</a></li>
+            <li><a href="contact.html">Mesa</a></li>
+            <li><a href="contact.html">Chandler</a></li>
+            <li><a href="contact.html">Gilbert</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Sarvam Clean. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="https://www.facebook.com/p/Sarvam-Cleaning-100065245341114/" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><i data-lucide="facebook"></i></a>
+          <a href="https://www.instagram.com/sarvamclean/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><i data-lucide="instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       FLOATING ACTION BUTTONS
+       ============================================ -->
+  <div class="floating-buttons">
+    <a href="tel:+16025765560" class="floating-btn floating-btn--call" aria-label="Call us">
+      <i data-lucide="phone"></i>
+      <span class="floating-btn__tooltip">Call 602-576-5560</span>
+    </a>
+    <a href="sms:+16025765560" class="floating-btn floating-btn--sms" aria-label="Text us">
+      <i data-lucide="message-circle"></i>
+      <span class="floating-btn__tooltip">Text Us</span>
+    </a>
+    <button class="floating-btn floating-btn--contact" aria-label="Contact form" onclick="openModal()">
+      <i data-lucide="mail"></i>
+      <span class="floating-btn__tooltip">Quick Quote</span>
+    </button>
+  </div>
+
+  <!-- ============================================
+       QUOTE MODAL
+       ============================================ -->
+  <div class="modal" id="quoteModal">
+    <div class="modal__overlay" onclick="closeModal()"></div>
+    <div class="modal__content">
+      <button class="modal__close" onclick="closeModal()" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      
+      <h2 class="modal__title">Get a <span class="gradient-text">Free Quote</span></h2>
+      
+      <form id="modal-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="modal-name">Full Name *</label>
+            <input type="text" id="modal-name" name="name" class="form-input" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="modal-email">Email *</label>
+            <input type="email" id="modal-email" name="email" class="form-input" placeholder="your@email.com" required>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="modal-phone">Phone *</label>
+            <input type="tel" id="modal-phone" name="phone" class="form-input" placeholder="(602) 555-1234" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="modal-service">Service Type *</label>
+            <select id="modal-service" name="service" class="form-select" required>
+              <option value="">Select service...</option>
+              <option value="airbnb">Airbnb / Short-Term Rental</option>
+              <option value="vacation-rental">Vacation Rental</option>
+              <option value="real-estate">Real Estate</option>
+              <option value="move-in">Move-In Cleaning</option>
+              <option value="move-out">Move-Out Cleaning</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="modal-bedrooms">Bedrooms</label>
+            <select id="modal-bedrooms" name="bedrooms" class="form-select">
+              <option value="">Select...</option>
+              <option value="studio">Studio</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5+">5+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="modal-bathrooms">Bathrooms</label>
+            <select id="modal-bathrooms" name="bathrooms" class="form-select">
+              <option value="">Select...</option>
+              <option value="1">1</option>
+              <option value="1.5">1.5</option>
+              <option value="2">2</option>
+              <option value="2.5">2.5</option>
+              <option value="3+">3+</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label" for="modal-message">Additional Details</label>
+          <textarea id="modal-message" name="message" class="form-textarea" placeholder="Tell us about your property..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn--primary btn--large" style="width: 100%;">
+          Submit Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+    
+    // Modal Functions
+    function openModal() {
+      document.getElementById('quoteModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    
+    function closeModal() {
+      document.getElementById('quoteModal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    
+    // Close modal on Escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeModal();
+      }
+    });
+    
+    // Modal form submission
+    document.getElementById('modal-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you! We will contact you within 24 hours.');
+      closeModal();
+      this.reset();
+    });
+  </script>
+</body>
+</html>

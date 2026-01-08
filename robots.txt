@@ -1,0 +1,22 @@
+# Sarvam Clean - Robots.txt
+# https://sarvamclean.com
+
+# Allow all web crawlers
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://sarvamclean.com/sitemap.xml
+
+# Disallow admin or private directories (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow important resources
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Crawl-delay for polite crawling (optional)
+Crawl-delay: 1
+
